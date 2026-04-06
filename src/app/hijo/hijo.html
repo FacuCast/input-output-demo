@@ -1,0 +1,17 @@
+﻿<div class="hijo-card">
+    <h3>🦔 Componente HIJO</h3>
+
+    <p>
+        valor recibido del PADRE (INPUT):
+        <strong class="numero">{{ valor() }}</strong>
+    </p>
+
+    <div class="botones">
+        <button (click)="sumar()">Incrementar</button>
+        <button (click)="restar()">Decrementar</button>
+    </div>
+
+    <small class="nota">
+        Este componente no GUARDA el numero, solo lo RECIBE y PIDE cambios. El estado siempre vive en el PADRE.
+    </small>
+</div>

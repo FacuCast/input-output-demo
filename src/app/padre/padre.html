@@ -1,0 +1,26 @@
+﻿<div class="padre-card">
+    <h2>🐱‍💻 Componente PADRE</h2>
+    <P>
+        contador (Lo guarda el PADRE):
+        <strong class="numero">{{ contador() }}</strong>
+    </P>
+<input type="text" [(ngModel)]="binding">
+    <app-hijo
+    [valor]="contador()"
+    (incrementar)="alIncremental()"
+    (decrementar)="alDecremental()"
+    />
+
+    <div class="historial">
+        <h4>Historial de eventos recibidos DEL HIJO</h4>
+        <ul>
+            @for (entrada of historial(); track $index){
+                <li>{{ entrada }}</li>
+            }
+            @empty {
+                <li class="vacio">Todavia nno hay nada</li>
+            }
+        </ul>
+
+    </div>
+</div>

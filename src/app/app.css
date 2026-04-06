@@ -1,0 +1,36 @@
+﻿body {
+  font-family: sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 20px;
+}
+
+.contenedor {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.explicacion {
+  background: #fff8e1;
+  border-left: 4px solid #f0b429;
+  padding: 12px 16px;
+  border-radius: 0 6px 6px 0;
+  margin-bottom: 24px;
+}
+
+.explicacion p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+
+code {
+  background: #eee;
+  padding: 2px 5px;
+  border-radius: 3px;
+  font-size: 0.9rem;
+}

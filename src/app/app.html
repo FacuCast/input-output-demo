@@ -1,0 +1,22 @@
+﻿<div class="contenedor">
+  <h1>Demo: Input y Output en Angular</h1>
+  <p>
+    <strong>INPUT</strong> = datos que bajan del padre al hijo
+  </p>
+  <p>
+    <strong>OUTPUT</strong> = eventos que suben del hijo al padre
+  </p>
+  <div class="explicacion">
+    <p>
+      <strong>INPUT</strong> - el padre le pasa datos al hijo usando
+      <code>[propiedad]="valor"</code>
+    </p>
+    <p>
+      <strong>OUTPUT</strong> - el hijo le avisa al padre usando
+      <code>(evento)="metodo()"</code>
+    </p>
+    <p>El estado siempre vive en el padre. El hijo solo muestra y avisa.</p>
+  </div>
+
+  <app-padre></app-padre>
+</div>

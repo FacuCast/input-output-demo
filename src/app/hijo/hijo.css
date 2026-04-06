@@ -1,0 +1,42 @@
+.hijo-card {
+  border: 2px solid #4a90d9;
+  border-radius: 8px;
+  padding: 20px;
+  background: #eaf4ff;
+  max-width: 320px;
+}
+
+.hijo-card h3 {
+  margin: 0 0 12px;
+  color: #2c5f8a;
+}
+
+.numero {
+  font-size: 1.4rem;
+  color: #1a3c5e;
+}
+
+.botones {
+  display: flex;
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.botones button {
+  padding: 8px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #4a90d9;
+  color: white;
+}
+
+.botones button:hover {
+  background: #2c6fad;
+}
+
+.nota {
+  color: #555;
+  font-style: italic;
+}
